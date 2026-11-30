@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # YLSB v0.4-rc3 — Your Local LLM 標準試験「松竹梅」
 
 **Engine: `v0.4-rc3`（prerelease） · 評価policy: `YLSB-v0.4-rc1` · v0.4 fixture: `fixtures/v0.4-rc1/`**
@@ -188,3 +190,7 @@ python3 tools/regenerate_v04.py --check
 v0.3 UMEのrawレポートdirectory／ZIPは `python3 tools/ylsb.py import-raw ./submission.zip --dry-run` で検査できます。取り込みと重複検知の手順は [Raw report import](docs/RAW_REPORT_IMPORT.md) を参照してください。
 
 詳細な要求チェックは [`docs/V0.4_PLAN.md`](docs/V0.4_PLAN.md)、移行手順とbaselineは [`docs/V0.4_MIGRATION.md`](docs/V0.4_MIGRATION.md)、生成結果に基づく証拠は [`docs/V0.4_IMPLEMENTATION_REPORT.md`](docs/V0.4_IMPLEMENTATION_REPORT.md)を参照してください。評価policyはrc1のまま、生成engineの版をrc3として記録します。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
